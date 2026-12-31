@@ -55,7 +55,7 @@
     "better-sqlite3-multiple-ciphers": "^13.0.3",
     "minimatch@10": "^11.0.4",
     "fast-uri": "^4.2.3",
-    "tar": "^7.5.18",
+    "tar": "^8.0.0",
     "tmp": "^0.2.7",
     "@tootallnate/once": "^3.0.1",
     "ip": "^2.0.1",
